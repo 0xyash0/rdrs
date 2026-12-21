@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RDRS Security Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 24px; }
+    h1 { margin-top: 0; color: #38bdf8; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 16px; }
+    .card { background: #1e293b; border-radius: 10px; padding: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
+    .score { font-size: 42px; font-weight: bold; }
+    .Normal { color: #22c55e; }
+    .Warning { color: #f59e0b; }
+    .Critical { color: #ef4444; }
+    ul { list-style: none; padding: 0; margin: 0; max-height: 220px; overflow-y: auto; }
+    li { padding: 6px 0; border-bottom: 1px solid #334155; font-size: 13px; }
+    .muted { color: #94a3b8; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>RDRS — Ransomware Detection &amp; Response</h1>
+  <div class="grid">
+    <div class="card">
+      <div class="muted">CURRENT THREAT LEVEL</div>
+      <div id="level" class="score Normal">Normal</div>
+      <div id="scoreText" class="muted">Score: 0 / 100</div>
+      <div id="reasons" class="muted">Signals: none</div>
+    </div>
+    <div class="card">
+      <div class="muted">RECENT ALERTS</div>
+      <ul id="alerts"><li>Loading...</li></ul>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <div class="muted">RECENT FILE EVENTS</div>
+      <ul id="events"><li>Loading...</li></ul>
+    </div>
+    <div class="card">
+      <div class="muted">INCIDENT REPORTS</div>
+      <ul id="reports"><li>Loading...</li></ul>
+    </div>
+  </div>
+  <script>
+    async function refresh() {
+      try {
+        const [statusRes, alertsRes, eventsRes, reportsRes] = await Promise.all([
+          fetch('/status'), fetch('/alerts'), fetch('/events'), fetch('/reports')
+        ]);
+        const status = await statusRes.json();
+        const alerts = await alertsRes.json();
+        const events = await eventsRes.json();
+        const reports = await reportsRes.json();
+        const levelEl = document.getElementById('level');
+        levelEl.textContent = status.level;
+        levelEl.className = 'score ' + status.level;
+        document.getElementById('scoreText').textContent = 'Score: ' + status.score + ' / 100';
+        document.getElementById('reasons').textContent = 'Signals: ' + (status.reasons && status.reasons.length ? status.reasons.join(', ') : 'none');
+        document.getElementById('alerts').innerHTML = alerts.length ? alerts.map(a => '<li><strong class="' + a.level + '">' + a.level + '</strong> (' + a.score + ') — ' + a.message + '</li>').join('') : '<li class="muted">No alerts yet.</li>';
+        document.getElementById('events').innerHTML = events.length ? events.map(e => '<li><strong>' + e.event_type + '</strong> — ' + e.path + '</li>').join('') : '<li class="muted">No file events logged yet.</li>';
+        document.getElementById('reports').innerHTML = reports.length ? reports.map(r => '<li><strong>Incident #' + r.id + '</strong> — Score ' + r.score + ' (' + r.suspect_process + ')</li>').join('') : '<li class="muted">No incidents yet.</li>';
+      } catch (err) { console.error(err); }
+    }
+    refresh();
+    setInterval(refresh, 3000);
+  </script>
+</body>
+</html>

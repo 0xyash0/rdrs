@@ -1,0 +1,212 @@
+2026-12-21 09:36:55 | INFO     | [#1] CREATED | data\sandbox\test.txt
+2026-12-21 09:36:55 | INFO     | [#2] MODIFIED | data\sandbox\test.txt
+2026-12-21 09:36:55 | INFO     | [#3] RENAMED | data\sandbox\test.txt -> data\sandbox\test_locked.locked
+2026-12-21 09:36:57 | INFO     | [#4] DELETED | data\sandbox\test_locked.locked
+2026-12-21 09:37:03 | INFO     | [#5] CREATED | data\sandbox\test.txt
+2026-12-21 09:37:03 | INFO     | [#6] MODIFIED | data\sandbox\test.txt
+2026-12-21 09:37:03 | INFO     | [#7] RENAMED | data\sandbox\test.txt -> data\sandbox\test_locked.locked
+2026-12-21 09:37:17 | INFO     | [#8] CREATED | data\sandbox\test.txt
+2026-12-21 09:37:17 | INFO     | [#9] MODIFIED | data\sandbox\test.txt
+2026-12-21 09:37:17 | INFO     | [#10] DELETED | data\sandbox\test_locked.locked
+2026-12-21 09:54:57 | INFO     | [#11] CREATED | data\sandbox\file_0.txt
+2026-12-21 09:54:57 | INFO     | [#12] MODIFIED | data\sandbox\file_0.txt
+2026-12-21 09:54:57 | INFO     | [#13] CREATED | data\sandbox\file_1.txt
+2026-12-21 09:54:57 | INFO     | [#14] MODIFIED | data\sandbox\file_1.txt
+2026-12-21 09:54:57 | INFO     | [#15] CREATED | data\sandbox\file_2.txt
+2026-12-21 09:54:57 | INFO     | [#16] MODIFIED | data\sandbox\file_2.txt
+2026-12-21 09:54:57 | INFO     | [#17] CREATED | data\sandbox\file_3.txt
+2026-12-21 09:54:57 | INFO     | [#18] MODIFIED | data\sandbox\file_3.txt
+2026-12-21 09:54:57 | INFO     | [#19] CREATED | data\sandbox\file_4.txt
+2026-12-21 09:54:57 | INFO     | [#20] MODIFIED | data\sandbox\file_4.txt
+2026-12-21 09:54:57 | INFO     | [#21] CREATED | data\sandbox\file_5.txt
+2026-12-21 09:54:57 | INFO     | [#22] MODIFIED | data\sandbox\file_5.txt
+2026-12-21 09:54:57 | INFO     | [#23] CREATED | data\sandbox\file_6.txt
+2026-12-21 09:54:57 | INFO     | [#24] MODIFIED | data\sandbox\file_6.txt
+2026-12-21 09:54:57 | INFO     | [#25] CREATED | data\sandbox\file_7.txt
+2026-12-21 09:54:57 | INFO     | [#26] MODIFIED | data\sandbox\file_7.txt
+2026-12-21 09:54:57 | INFO     | [#27] CREATED | data\sandbox\file_8.txt
+2026-12-21 09:54:57 | INFO     | [#28] MODIFIED | data\sandbox\file_8.txt
+2026-12-21 09:54:57 | INFO     | [#29] CREATED | data\sandbox\file_9.txt
+2026-12-21 09:54:57 | INFO     | [#30] MODIFIED | data\sandbox\file_9.txt
+2026-12-21 09:54:57 | INFO     | [#31] CREATED | data\sandbox\file_10.txt
+2026-12-21 09:54:57 | INFO     | [#32] MODIFIED | data\sandbox\file_10.txt
+2026-12-21 09:54:57 | INFO     | [#33] CREATED | data\sandbox\file_11.txt
+2026-12-21 09:54:57 | INFO     | [#34] MODIFIED | data\sandbox\file_11.txt
+2026-12-21 09:54:57 | INFO     | [#35] CREATED | data\sandbox\file_12.txt
+2026-12-21 09:54:57 | INFO     | [#36] MODIFIED | data\sandbox\file_12.txt
+2026-12-21 09:54:57 | INFO     | [#37] CREATED | data\sandbox\file_13.txt
+2026-12-21 09:54:57 | INFO     | [#38] MODIFIED | data\sandbox\file_13.txt
+2026-12-21 09:54:57 | INFO     | [#39] CREATED | data\sandbox\file_14.txt
+2026-12-21 09:54:57 | INFO     | [#40] MODIFIED | data\sandbox\file_14.txt
+2026-12-21 09:54:57 | INFO     | [#41] CREATED | data\sandbox\file_15.txt
+2026-12-21 09:54:57 | INFO     | [#42] MODIFIED | data\sandbox\file_15.txt
+2026-12-21 09:54:57 | INFO     | [#43] CREATED | data\sandbox\file_16.txt
+2026-12-21 09:54:57 | INFO     | [#44] MODIFIED | data\sandbox\file_16.txt
+2026-12-21 09:54:57 | INFO     | [#45] CREATED | data\sandbox\file_17.txt
+2026-12-21 09:54:57 | INFO     | [#46] MODIFIED | data\sandbox\file_17.txt
+2026-12-21 09:54:57 | INFO     | [#47] CREATED | data\sandbox\file_18.txt
+2026-12-21 09:54:57 | INFO     | [#48] MODIFIED | data\sandbox\file_18.txt
+2026-12-21 09:54:57 | INFO     | [#49] CREATED | data\sandbox\file_19.txt
+2026-12-21 09:54:57 | INFO     | [#50] MODIFIED | data\sandbox\file_19.txt
+2026-12-21 09:54:57 | INFO     | [#51] CREATED | data\sandbox\file_20.txt
+2026-12-21 09:54:57 | INFO     | [#52] MODIFIED | data\sandbox\file_20.txt
+2026-12-21 09:54:57 | INFO     | [#53] CREATED | data\sandbox\file_21.txt
+2026-12-21 09:54:57 | INFO     | [#54] MODIFIED | data\sandbox\file_21.txt
+2026-12-21 09:54:57 | INFO     | [#55] CREATED | data\sandbox\file_22.txt
+2026-12-21 09:54:57 | INFO     | [#56] MODIFIED | data\sandbox\file_22.txt
+2026-12-21 09:54:57 | INFO     | [#57] CREATED | data\sandbox\file_23.txt
+2026-12-21 09:54:57 | INFO     | [#58] MODIFIED | data\sandbox\file_23.txt
+2026-12-21 09:54:57 | INFO     | [#59] CREATED | data\sandbox\file_24.txt
+2026-12-21 09:54:57 | INFO     | [#60] MODIFIED | data\sandbox\file_24.txt
+2026-12-21 09:54:57 | INFO     | [#61] CREATED | data\sandbox\file_25.txt
+2026-12-21 09:54:57 | INFO     | [#62] MODIFIED | data\sandbox\file_25.txt
+2026-12-21 09:54:57 | INFO     | [#63] CREATED | data\sandbox\file_26.txt
+2026-12-21 09:54:57 | INFO     | [#64] MODIFIED | data\sandbox\file_26.txt
+2026-12-21 09:54:57 | INFO     | [#65] CREATED | data\sandbox\file_27.txt
+2026-12-21 09:54:57 | INFO     | [#66] MODIFIED | data\sandbox\file_27.txt
+2026-12-21 09:54:57 | INFO     | [#67] CREATED | data\sandbox\file_28.txt
+2026-12-21 09:54:57 | INFO     | [#68] MODIFIED | data\sandbox\file_28.txt
+2026-12-21 09:54:57 | INFO     | [#69] CREATED | data\sandbox\file_29.txt
+2026-12-21 09:54:57 | INFO     | [#70] MODIFIED | data\sandbox\file_29.txt
+2026-12-21 09:54:57 | INFO     | [#71] CREATED | data\sandbox\file_30.txt
+2026-12-21 09:54:57 | INFO     | [#72] MODIFIED | data\sandbox\file_30.txt
+2026-12-21 09:54:57 | INFO     | [#73] CREATED | data\sandbox\file_31.txt
+2026-12-21 09:54:57 | INFO     | [#74] MODIFIED | data\sandbox\file_31.txt
+2026-12-21 09:54:57 | INFO     | [#75] CREATED | data\sandbox\file_32.txt
+2026-12-21 09:54:57 | INFO     | [#76] MODIFIED | data\sandbox\file_32.txt
+2026-12-21 09:54:57 | INFO     | [#77] CREATED | data\sandbox\file_33.txt
+2026-12-21 09:54:57 | INFO     | [#78] MODIFIED | data\sandbox\file_33.txt
+2026-12-21 09:54:57 | INFO     | [#79] CREATED | data\sandbox\file_34.txt
+2026-12-21 09:54:57 | INFO     | [#80] MODIFIED | data\sandbox\file_34.txt
+2026-12-21 09:54:57 | INFO     | [#81] CREATED | data\sandbox\file_35.txt
+2026-12-21 09:54:57 | INFO     | [#82] MODIFIED | data\sandbox\file_35.txt
+2026-12-21 09:54:57 | INFO     | [#83] CREATED | data\sandbox\file_36.txt
+2026-12-21 09:54:57 | INFO     | [#84] MODIFIED | data\sandbox\file_36.txt
+2026-12-21 09:54:57 | INFO     | [#85] CREATED | data\sandbox\file_37.txt
+2026-12-21 09:54:57 | INFO     | [#86] MODIFIED | data\sandbox\file_37.txt
+2026-12-21 09:54:57 | INFO     | [#87] CREATED | data\sandbox\file_38.txt
+2026-12-21 09:54:57 | INFO     | [#88] MODIFIED | data\sandbox\file_38.txt
+2026-12-21 09:54:57 | INFO     | [#89] CREATED | data\sandbox\file_39.txt
+2026-12-21 09:54:57 | INFO     | [#90] MODIFIED | data\sandbox\file_39.txt
+2026-12-21 09:54:57 | INFO     | [#91] CREATED | data\sandbox\file_40.txt
+2026-12-21 09:54:57 | INFO     | [#92] MODIFIED | data\sandbox\file_40.txt
+2026-12-21 09:54:57 | INFO     | [#93] CREATED | data\sandbox\file_41.txt
+2026-12-21 09:54:57 | INFO     | [#94] MODIFIED | data\sandbox\file_41.txt
+2026-12-21 09:54:57 | INFO     | [#95] CREATED | data\sandbox\file_42.txt
+2026-12-21 09:54:57 | INFO     | [#96] MODIFIED | data\sandbox\file_42.txt
+2026-12-21 09:54:57 | INFO     | [#97] CREATED | data\sandbox\file_43.txt
+2026-12-21 09:54:57 | INFO     | [#98] MODIFIED | data\sandbox\file_43.txt
+2026-12-21 09:54:57 | INFO     | [#99] CREATED | data\sandbox\file_44.txt
+2026-12-21 09:54:57 | INFO     | [#100] MODIFIED | data\sandbox\file_44.txt
+2026-12-21 09:54:57 | INFO     | [#101] CREATED | data\sandbox\file_45.txt
+2026-12-21 09:54:57 | INFO     | [#102] MODIFIED | data\sandbox\file_45.txt
+2026-12-21 09:54:57 | INFO     | [#103] CREATED | data\sandbox\file_46.txt
+2026-12-21 09:54:57 | INFO     | [#104] MODIFIED | data\sandbox\file_46.txt
+2026-12-21 09:54:57 | INFO     | [#105] CREATED | data\sandbox\file_47.txt
+2026-12-21 09:54:57 | INFO     | [#106] MODIFIED | data\sandbox\file_47.txt
+2026-12-21 09:54:57 | INFO     | [#107] CREATED | data\sandbox\file_48.txt
+2026-12-21 09:54:57 | INFO     | [#108] MODIFIED | data\sandbox\file_48.txt
+2026-12-21 09:54:57 | INFO     | [#109] CREATED | data\sandbox\file_49.txt
+2026-12-21 09:54:57 | INFO     | [#110] MODIFIED | data\sandbox\file_49.txt
+2026-12-21 09:54:57 | INFO     | [#111] MODIFIED | data\sandbox\file_0.txt
+2026-12-21 09:54:57 | INFO     | [#112] RENAMED | data\sandbox\file_0.txt -> data\sandbox\file_0.locked
+2026-12-21 09:54:57 | INFO     | [#113] MODIFIED | data\sandbox\file_1.txt
+2026-12-21 09:54:57 | INFO     | [#114] RENAMED | data\sandbox\file_1.txt -> data\sandbox\file_1.locked
+2026-12-21 09:54:57 | INFO     | [#115] MODIFIED | data\sandbox\file_10.txt
+2026-12-21 09:54:57 | INFO     | [#116] RENAMED | data\sandbox\file_10.txt -> data\sandbox\file_10.locked
+2026-12-21 09:54:57 | INFO     | [#117] MODIFIED | data\sandbox\file_11.txt
+2026-12-21 09:54:57 | INFO     | [#118] RENAMED | data\sandbox\file_11.txt -> data\sandbox\file_11.locked
+2026-12-21 09:54:57 | INFO     | [#119] MODIFIED | data\sandbox\file_12.txt
+2026-12-21 09:54:57 | INFO     | [#120] RENAMED | data\sandbox\file_12.txt -> data\sandbox\file_12.locked
+2026-12-21 09:54:57 | INFO     | [#121] MODIFIED | data\sandbox\file_13.txt
+2026-12-21 09:54:57 | INFO     | [#122] RENAMED | data\sandbox\file_13.txt -> data\sandbox\file_13.locked
+2026-12-21 09:54:57 | INFO     | [#123] MODIFIED | data\sandbox\file_14.txt
+2026-12-21 09:54:57 | INFO     | [#124] RENAMED | data\sandbox\file_14.txt -> data\sandbox\file_14.locked
+2026-12-21 09:54:57 | INFO     | [#125] MODIFIED | data\sandbox\file_15.txt
+2026-12-21 09:54:57 | INFO     | [#126] RENAMED | data\sandbox\file_15.txt -> data\sandbox\file_15.locked
+2026-12-21 09:54:57 | INFO     | [#127] MODIFIED | data\sandbox\file_16.txt
+2026-12-21 09:54:57 | INFO     | [#128] RENAMED | data\sandbox\file_16.txt -> data\sandbox\file_16.locked
+2026-12-21 09:54:57 | INFO     | [#129] MODIFIED | data\sandbox\file_17.txt
+2026-12-21 09:54:57 | INFO     | [#130] RENAMED | data\sandbox\file_17.txt -> data\sandbox\file_17.locked
+2026-12-21 09:54:57 | INFO     | [#131] MODIFIED | data\sandbox\file_18.txt
+2026-12-21 09:54:57 | INFO     | [#132] RENAMED | data\sandbox\file_18.txt -> data\sandbox\file_18.locked
+2026-12-21 09:54:57 | INFO     | [#133] MODIFIED | data\sandbox\file_19.txt
+2026-12-21 09:54:57 | INFO     | [#134] RENAMED | data\sandbox\file_19.txt -> data\sandbox\file_19.locked
+2026-12-21 09:54:57 | INFO     | [#135] MODIFIED | data\sandbox\file_2.txt
+2026-12-21 09:54:57 | INFO     | [#136] RENAMED | data\sandbox\file_2.txt -> data\sandbox\file_2.locked
+2026-12-21 09:54:57 | INFO     | [#137] MODIFIED | data\sandbox\file_20.txt
+2026-12-21 09:54:57 | INFO     | [#138] RENAMED | data\sandbox\file_20.txt -> data\sandbox\file_20.locked
+2026-12-21 09:54:57 | INFO     | [#139] MODIFIED | data\sandbox\file_21.txt
+2026-12-21 09:54:57 | INFO     | [#140] RENAMED | data\sandbox\file_21.txt -> data\sandbox\file_21.locked
+2026-12-21 09:54:57 | INFO     | [#141] MODIFIED | data\sandbox\file_22.txt
+2026-12-21 09:54:57 | INFO     | [#142] RENAMED | data\sandbox\file_22.txt -> data\sandbox\file_22.locked
+2026-12-21 09:54:57 | INFO     | [#143] MODIFIED | data\sandbox\file_23.txt
+2026-12-21 09:54:57 | INFO     | [#144] RENAMED | data\sandbox\file_23.txt -> data\sandbox\file_23.locked
+2026-12-21 09:54:57 | INFO     | [#145] MODIFIED | data\sandbox\file_24.txt
+2026-12-21 09:54:57 | INFO     | [#146] RENAMED | data\sandbox\file_24.txt -> data\sandbox\file_24.locked
+2026-12-21 09:54:57 | INFO     | [#147] MODIFIED | data\sandbox\file_25.txt
+2026-12-21 09:54:57 | INFO     | [#148] RENAMED | data\sandbox\file_25.txt -> data\sandbox\file_25.locked
+2026-12-21 09:54:57 | INFO     | [#149] MODIFIED | data\sandbox\file_26.txt
+2026-12-21 09:54:57 | INFO     | [#150] RENAMED | data\sandbox\file_26.txt -> data\sandbox\file_26.locked
+2026-12-21 09:54:57 | INFO     | [#151] MODIFIED | data\sandbox\file_27.txt
+2026-12-21 09:54:57 | INFO     | [#152] RENAMED | data\sandbox\file_27.txt -> data\sandbox\file_27.locked
+2026-12-21 09:54:57 | INFO     | [#153] MODIFIED | data\sandbox\file_28.txt
+2026-12-21 09:54:57 | INFO     | [#154] RENAMED | data\sandbox\file_28.txt -> data\sandbox\file_28.locked
+2026-12-21 09:54:57 | INFO     | [#155] MODIFIED | data\sandbox\file_29.txt
+2026-12-21 09:54:57 | INFO     | [#156] RENAMED | data\sandbox\file_29.txt -> data\sandbox\file_29.locked
+2026-12-21 09:54:57 | INFO     | [#157] MODIFIED | data\sandbox\file_3.txt
+2026-12-21 09:54:57 | INFO     | [#158] RENAMED | data\sandbox\file_3.txt -> data\sandbox\file_3.locked
+2026-12-21 09:54:57 | INFO     | [#159] MODIFIED | data\sandbox\file_30.txt
+2026-12-21 09:54:57 | INFO     | [#160] RENAMED | data\sandbox\file_30.txt -> data\sandbox\file_30.locked
+2026-12-21 09:54:57 | INFO     | [#161] MODIFIED | data\sandbox\file_31.txt
+2026-12-21 09:54:57 | INFO     | [#162] RENAMED | data\sandbox\file_31.txt -> data\sandbox\file_31.locked
+2026-12-21 09:54:57 | INFO     | [#163] MODIFIED | data\sandbox\file_32.txt
+2026-12-21 09:54:57 | INFO     | [#164] RENAMED | data\sandbox\file_32.txt -> data\sandbox\file_32.locked
+2026-12-21 09:54:57 | INFO     | [#165] MODIFIED | data\sandbox\file_33.txt
+2026-12-21 09:54:57 | INFO     | [#166] RENAMED | data\sandbox\file_33.txt -> data\sandbox\file_33.locked
+2026-12-21 09:54:57 | INFO     | [#167] MODIFIED | data\sandbox\file_34.txt
+2026-12-21 09:54:57 | INFO     | [#168] RENAMED | data\sandbox\file_34.txt -> data\sandbox\file_34.locked
+2026-12-21 09:54:57 | INFO     | [#169] MODIFIED | data\sandbox\file_35.txt
+2026-12-21 09:54:57 | INFO     | [#170] RENAMED | data\sandbox\file_35.txt -> data\sandbox\file_35.locked
+2026-12-21 09:54:57 | INFO     | [#171] MODIFIED | data\sandbox\file_36.txt
+2026-12-21 09:54:57 | INFO     | [#172] RENAMED | data\sandbox\file_36.txt -> data\sandbox\file_36.locked
+2026-12-21 09:54:57 | INFO     | [#173] MODIFIED | data\sandbox\file_37.txt
+2026-12-21 09:54:57 | INFO     | [#174] RENAMED | data\sandbox\file_37.txt -> data\sandbox\file_37.locked
+2026-12-21 09:54:57 | INFO     | [#175] MODIFIED | data\sandbox\file_38.txt
+2026-12-21 09:54:57 | INFO     | [#176] RENAMED | data\sandbox\file_38.txt -> data\sandbox\file_38.locked
+2026-12-21 09:54:57 | INFO     | [#177] MODIFIED | data\sandbox\file_39.txt
+2026-12-21 09:54:57 | INFO     | [#178] RENAMED | data\sandbox\file_39.txt -> data\sandbox\file_39.locked
+2026-12-21 09:54:57 | INFO     | [#179] MODIFIED | data\sandbox\file_4.txt
+2026-12-21 09:54:57 | INFO     | [#180] RENAMED | data\sandbox\file_4.txt -> data\sandbox\file_4.locked
+2026-12-21 09:54:57 | INFO     | [#181] MODIFIED | data\sandbox\file_40.txt
+2026-12-21 09:54:57 | INFO     | [#182] RENAMED | data\sandbox\file_40.txt -> data\sandbox\file_40.locked
+2026-12-21 09:54:57 | INFO     | [#183] MODIFIED | data\sandbox\file_41.txt
+2026-12-21 09:54:57 | INFO     | [#184] RENAMED | data\sandbox\file_41.txt -> data\sandbox\file_41.locked
+2026-12-21 09:54:57 | INFO     | [#185] MODIFIED | data\sandbox\file_42.txt
+2026-12-21 09:54:57 | INFO     | [#186] RENAMED | data\sandbox\file_42.txt -> data\sandbox\file_42.locked
+2026-12-21 09:54:57 | INFO     | [#187] MODIFIED | data\sandbox\file_43.txt
+2026-12-21 09:54:57 | INFO     | [#188] RENAMED | data\sandbox\file_43.txt -> data\sandbox\file_43.locked
+2026-12-21 09:54:57 | INFO     | [#189] MODIFIED | data\sandbox\file_44.txt
+2026-12-21 09:54:57 | INFO     | [#190] RENAMED | data\sandbox\file_44.txt -> data\sandbox\file_44.locked
+2026-12-21 09:54:57 | INFO     | [#191] MODIFIED | data\sandbox\file_45.txt
+2026-12-21 09:54:57 | INFO     | [#192] RENAMED | data\sandbox\file_45.txt -> data\sandbox\file_45.locked
+2026-12-21 09:54:57 | INFO     | [#193] MODIFIED | data\sandbox\file_46.txt
+2026-12-21 09:54:57 | INFO     | [#194] RENAMED | data\sandbox\file_46.txt -> data\sandbox\file_46.locked
+2026-12-21 09:54:57 | INFO     | [#195] MODIFIED | data\sandbox\file_47.txt
+2026-12-21 09:54:57 | INFO     | [#196] RENAMED | data\sandbox\file_47.txt -> data\sandbox\file_47.locked
+2026-12-21 09:54:57 | INFO     | [#197] MODIFIED | data\sandbox\file_48.txt
+2026-12-21 09:54:57 | INFO     | [#198] RENAMED | data\sandbox\file_48.txt -> data\sandbox\file_48.locked
+2026-12-21 09:54:57 | INFO     | [#199] MODIFIED | data\sandbox\file_49.txt
+2026-12-21 09:54:57 | INFO     | [#200] RENAMED | data\sandbox\file_49.txt -> data\sandbox\file_49.locked
+2026-12-21 09:54:57 | INFO     | [#201] MODIFIED | data\sandbox\file_5.txt
+2026-12-21 09:54:57 | INFO     | [#202] RENAMED | data\sandbox\file_5.txt -> data\sandbox\file_5.locked
+2026-12-21 09:54:57 | INFO     | [#203] MODIFIED | data\sandbox\file_6.txt
+2026-12-21 09:54:57 | INFO     | [#204] RENAMED | data\sandbox\file_6.txt -> data\sandbox\file_6.locked
+2026-12-21 09:54:57 | INFO     | [#205] MODIFIED | data\sandbox\file_7.txt
+2026-12-21 09:54:57 | INFO     | [#206] RENAMED | data\sandbox\file_7.txt -> data\sandbox\file_7.locked
+2026-12-21 09:54:57 | INFO     | [#207] MODIFIED | data\sandbox\file_8.txt
+2026-12-21 09:54:57 | INFO     | [#208] RENAMED | data\sandbox\file_8.txt -> data\sandbox\file_8.locked
+2026-12-21 09:54:57 | INFO     | [#209] MODIFIED | data\sandbox\file_9.txt
+2026-12-21 09:54:57 | INFO     | [#210] RENAMED | data\sandbox\file_9.txt -> data\sandbox\file_9.locked
+2026-12-21 09:54:57 | INFO     | [#211] MODIFIED | data\sandbox\test.txt
+2026-12-21 09:54:57 | INFO     | [#212] RENAMED | data\sandbox\test.txt -> data\sandbox\test.locked

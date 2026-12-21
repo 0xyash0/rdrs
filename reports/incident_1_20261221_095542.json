@@ -1,0 +1,14 @@
+{
+  "incident_id": 1,
+  "timestamp": "2026-12-21 04:12:11.659913",
+  "level": "Critical",
+  "threat_score": 95,
+  "suspect_process": "test_sim.py",
+  "affected_files": [],
+  "quarantine_dir": "./data/quarantine",
+  "recommendations": [
+    "Isolate the suspect process and verify its executable path.",
+    "Inspect copied evidence files in the quarantine folder.",
+    "Restore affected files from a clean backup if tampering is confirmed."
+  ]
+}

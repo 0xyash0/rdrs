@@ -1,0 +1,1 @@
+2026-12-21 09:42:11 | WARNING  | CRITICAL | Score=95 | Signals=['rapid_encryption', 'mass_rename', 'high_entropy'] | Suspect=test_sim.py
